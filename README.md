@@ -44,6 +44,7 @@ Update the database credentials in `DBConnection.java` according to your local M
 private static final String URL = "jdbc:mysql://localhost:3306/library_db";
 private static final String USERNAME = "root";
 private static final String PASSWORD = "Your_Password";
+```
 ## Project Type
 Console-Based Application
 
