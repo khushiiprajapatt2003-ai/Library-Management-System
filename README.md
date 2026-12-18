@@ -26,6 +26,24 @@ The project is organized into different packages:
 - Model
 - Service
 
+## Database Setup
+
+This project uses MySQL as its database.
+
+### Database Name
+`library_db`
+
+### Tables
+- `books` – Stores book details, ISBN, author, category, and availability.
+- `issue_records` – Stores book issue and return details, student information, due dates, and fine amounts.
+
+### Database Configuration
+Update the database credentials in `DBConnection.java` according to your local MySQL setup.
+
+```java
+private static final String URL = "jdbc:mysql://localhost:3306/library_db";
+private static final String USERNAME = "root";
+private static final String PASSWORD = "Your_Password";
 ## Project Type
 Console-Based Application
 
